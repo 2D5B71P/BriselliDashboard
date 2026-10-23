@@ -1,0 +1,10 @@
+id_insumo,nombre_insumo,unidad_medida,frecuencia_compra,costo_promedio_unidad,stock_actual,stock_minimo_alerta
+1,Leche Fresca Entera,Litros,Diaria,4.2,45.0,30.0
+2,Crema de Leche / Chantilly,Litros,Diaria,16.5,18.0,20.0
+3,Fresas Seleccionadas,Kg,Diaria,9.5,8.0,12.0
+4,Huevos Rosados Frescos,Bandeja x30,Diaria,18.0,15.0,10.0
+5,Harina Pastelera Extrasuave,Saco 50Kg,Semanal,135.0,6.0,3.0
+6,Azúcar Blanca e Impalpable,Saco 50Kg,Semanal,160.0,5.0,2.0
+7,Cobertura de Chocolate Bitter,Kg,Semanal,28.0,22.0,10.0
+8,Manjarblanco Artesanal,Balde 5Kg,Semanal,52.0,8.0,4.0
+9,Pulpa de Lúcuma y Maracuyá,Kg,Diaria,14.0,6.0,8.0

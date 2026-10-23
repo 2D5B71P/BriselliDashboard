@@ -1,0 +1,5 @@
+id_categoria,nombre_categoria,descripcion,requiere_cadena_frio
+1,Tortas Refrigeradas y Húmedas,"Tortas enteras con relleno lácteo, chantilly o frutas frescas",1
+2,Tortas Secas y de Chocolate,"Tortas con cobertura fudge, kekes especiales y masa elástica",0
+3,Postres en Porciones (Vitrina),Porciones individuales listas para consumo en local o llevar,1
+4,Bocaditos Dulces y Salados,"Empanadas horneadas, alfajores, milhojas y trufas",0

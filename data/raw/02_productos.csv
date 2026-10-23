@@ -1,0 +1,21 @@
+id_producto,codigo_sku,nombre_producto,id_categoria,tiempo_vida_util_horas,costo_produccion_unit,precio_venta_unit
+1,BRI-001,Torta Tres Leches de Vainilla (Entera),1,48,28.5,58.0
+2,BRI-002,Torta Tres Leches de Lúcuma (Entera),1,48,31.0,62.0
+3,BRI-003,Torta Selva Negra con Fresas,1,48,32.5,65.0
+4,BRI-004,Torta Helada Clásica de Durazno,1,72,22.0,48.0
+5,BRI-005,Cheesecake de Fresa Natural,1,48,34.0,68.0
+6,BRI-006,Cheesecake de Maracuyá,1,48,33.0,66.0
+7,BRI-007,Torta de Chocolate Húmeda con Fudge,2,72,26.0,54.0
+8,BRI-008,Torta Red Velvet con Frosting,1,48,35.0,70.0
+9,BRI-009,Tartaleta de Fresa y Crema Pastelera,3,24,3.8,8.5
+10,BRI-010,Porción de Milhojas con Manjarblanco,3,24,3.2,7.5
+11,BRI-011,Porción Tres Leches Clásica,3,24,4.2,9.0
+12,BRI-012,Porción de Crema Volteada Artesanal,3,48,3.0,7.0
+13,BRI-013,Pionono Relleno de Manjarblanco,3,48,2.8,6.5
+14,BRI-014,Porción Pie de Limón Merengado,3,24,3.5,8.0
+15,BRI-015,Mousse de Lúcuma y Chocolate (Vaso),3,48,4.0,9.5
+16,BRI-016,Empanada de Carne al Horno,4,24,2.2,5.5
+17,BRI-017,Empanada de Pollo con Champiñones,4,24,2.4,6.0
+18,BRI-018,Alfajor de Maicena con Manjar (Caja x6),4,72,5.5,12.0
+19,BRI-019,Relámpago de Chocolate y Crema,3,24,2.9,6.5
+20,BRI-020,Keke Inglés con Frutas Confitadas,2,96,12.0,25.0
