@@ -1,4 +1,4 @@
-USE BD_Pasteleria_Briselli;
+ÔªøUSE BD_Pasteleria_Briselli;
 GO
 
 -- 1. Insertamos un lote con merma alta (4 Tortas Selva Negra = S/ 130.00) para que el Trigger se dispare solo:
@@ -9,13 +9,13 @@ INSERT INTO dbo.Lote_Produccion_Diaria (
 VALUES ('2026-10-22', 3, 1, 20.5, 0, 18, 14, 4, 'Caducidad de crema chantilly / fruta fresca');
 GO
 
--- 2. LLAMADA AL TRIGGER AUTOM¡TICO (Muestra la tabla con las alertas generadas solas):
+-- 2. LLAMADA AL TRIGGER AUTOM√ÅTICO (Muestra la tabla con las alertas generadas solas):
 SELECT * FROM dbo.Auditoria_Alerta_Merma;
 
--- 3. LLAMADA AL PROCEDIMIENTO ALMACENADO DE RECOMENDACI”N (Muestra cu·nto hornear maÒana):
+-- 3. LLAMADA AL PROCEDIMIENTO ALMACENADO DE RECOMENDACI√ìN (Muestra cu√°nto hornear ma√±ana):
 EXEC dbo.usp_RecomendarProduccionDiaria @FechaObjetivo = '2026-10-23';
 
--- 4. LLAMADA A LAS 3 FUNCIONES ESCALARES (Costo Merma, Sem·foro y DNI Anonimizado):
+-- 4. LLAMADA A LAS 3 FUNCIONES ESCALARES (Costo Merma, Sem√°foro y DNI Anonimizado):
 SELECT TOP 5
     c.dni AS DNI_Real,
     dbo.fn_AnonimizarDNI(c.dni) AS DNI_Anonimizado,

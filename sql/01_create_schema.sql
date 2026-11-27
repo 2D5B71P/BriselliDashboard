@@ -1,6 +1,6 @@
--- =================================================================================
+ï»¿-- =================================================================================
 -- SCRIPT: 01_create_schema.sql
--- SCRIPT DE CREACIÓN DE ESQUEMA: BASE DE DATOS MADRE (OLTP)
+-- SCRIPT DE CREACIÃ“N DE ESQUEMA: BASE DE DATOS MADRE (OLTP)
 -- =================================================================================
 
 USE master;
@@ -19,7 +19,7 @@ GO
 USE BD_Pasteleria_Briselli;
 GO
 
--- 1.1 Tabla de Categorías
+-- 1.1 Tabla de CategorÃ­as
 CREATE TABLE Categoria (
     id_categoria INT IDENTITY(1,1) PRIMARY KEY,
     nombre_categoria VARCHAR(60) NOT NULL,
@@ -83,7 +83,7 @@ CREATE TABLE Compra_Insumo (
     proveedor VARCHAR(80) NOT NULL
 );
 
--- 1.7 Tabla Central: Lotes de Producción Diaria y Mermas
+-- 1.7 Tabla Central: Lotes de ProducciÃ³n Diaria y Mermas
 CREATE TABLE Lote_Produccion_Diaria (
     id_lote INT IDENTITY(1,1) PRIMARY KEY,
     fecha_produccion DATE NOT NULL,
@@ -119,7 +119,7 @@ CREATE TABLE Venta_Detalle (
     precio_unitario DECIMAL(10,2) NOT NULL
 );
 
--- 1.10 Tabla de Auditoría para el Trigger
+-- 1.10 Tabla de AuditorÃ­a para el Trigger
 CREATE TABLE Auditoria_Alerta_Merma (
     id_alerta INT IDENTITY(1,1) PRIMARY KEY,
     fecha_registro DATETIME DEFAULT GETDATE(),
@@ -131,4 +131,4 @@ CREATE TABLE Auditoria_Alerta_Merma (
 );
 GO
 
-PRINT 'Esquema de BD_Pasteleria_Briselli creado exitosamente. Las tablas están vacías.';
+PRINT 'Esquema de BD_Pasteleria_Briselli creado exitosamente. Las tablas estÃ¡n vacÃ­as.';

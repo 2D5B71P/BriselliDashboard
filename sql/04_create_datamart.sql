@@ -1,4 +1,4 @@
--- =================================================================================
+﻿-- =================================================================================
 -- SCRIPT: 04_create_datamart.sql
 -- DESCRIPCIÓN: Creación del Data Mart Dimensional (DATAMART_BRISELLI) y su proceso
 --             automatizado de Extracción, Transformación y Carga (ETL) desde la
