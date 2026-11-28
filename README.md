@@ -55,9 +55,14 @@ BriselliDashboard/
 ├── bi/
 │   └── Briselli.pbix                  ← Reporte Power BI (modelo + dashboard)
 └── bigdata/                           ← Etapa Big Data (Databricks / Spark)
+    ├── README.MD                      ← Documento sobre la solución Big Data
+    ├── ARQUITECTURA.MD                ← Documento sobre arquitectura
     ├── arquitectura.png               ← Gráfico de arquitectura Medallion
     ├── 01_pipeline_medallion.ipynb    ← Notebook canónico (Bronze→Silver→Gold, persistencia, ETL, visualizaciones)
-    └── experimentos/                  ← (siguiente etapa) 
+    ├── KP1-Visualisation.png          ← Gráfico renderizado por la visualización en KP1.
+    ├── KP4-Visualisation.png          ← Gráfico renderizado por la visualización en KP4.
+└── experimentos/                      ← Experimentos
+    ├── experimentos.docx              ← Documentación sobre experimentos realizados
 ```
 
 ---
@@ -118,7 +123,7 @@ Verificación ejecutada sobre los archivos en `data/raw/` (2024-01-01 → 2026-1
 
 ---
 
-## 🔧 Cómo ejecutar el proyecto BI
+## Cómo ejecutar el proyecto BI
 
 > Se requieren **SQL Server** (SSMS) y **Power BI Desktop**.
 
@@ -145,7 +150,7 @@ Verificación ejecutada sobre los archivos en `data/raw/` (2024-01-01 → 2026-1
 
 ---
 
-## 📚 Contexto académico
+## Contexto académico
 
 Dataset operativo modelado con autorización para fines exclusivos de investigación académica en el
 curso **Base de Datos Avanzadas y Big Data (NRC 26043)** — Universidad Privada del Norte (UPN).
