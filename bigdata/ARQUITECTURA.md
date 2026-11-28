@@ -16,20 +16,20 @@ Gráfico de arquitectura: arquitectura.png
 
 ## Capas Medallion
 
-### 🥉 Bronze — ingesta cruda
+### Bronze — ingesta cruda
 - `spark.read.csv` con `inferSchema`, sobre el dataset del Volumen.
 - **Escalado de estrés** (volumen Big Data): `crossJoin` para generar réplicas 1× / 50× / 100×
   (20,400 → 1,020,050 → 2,040,100 filas) que ejercitan el motor.
 - Inspección de esquema (`printSchema`) y auditoría de nulos / duplicados.
 
-### 🥈 Silver — limpieza y transformación
+### Silver — limpieza y transformación
 - `na.fill({motivo_merma: 'Sin merma'})`, `na.drop(columnas críticas)`, `dropDuplicates([id_lote])`.
 - `filter` de integridad: `producidas > 0` **y** `producidas = vendidas + mermadas`.
 - `select` del subconjunto relevante, `withColumnRenamed` (`temperatura_dia_c → temperatura_c`).
 - `withColumn` de métrica derivada: `tasa_absorcion_pct = vendidas*100/producidas`.
 - Persistencia en **Parquet (compresión Snappy)** particionado por `anio` y `nombre_categoria`.
 
-### 🥇 Gold — agregados analíticos
+### Gold — agregados analíticos
 - `groupBy(nombre_categoria)` con `agg(sum, round)`:
   produce totales de producción/venta/merma, ingresos (S/), pérdida por merma (S/) y **% de merma**.
 - **Persistencia definitiva** en tabla administrada de Unity Catalog vía `saveAsTable()`.
